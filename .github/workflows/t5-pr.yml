@@ -1,0 +1,9 @@
+name: t5-pr
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo plain pull_request
