@@ -1,0 +1,9 @@
+name: t4-inline
+on: pull_request_target
+permissions:
+  contents: read
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo inline
