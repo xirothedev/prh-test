@@ -1,0 +1,11 @@
+name: rw-perm
+on: workflow_call
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - run: echo hello

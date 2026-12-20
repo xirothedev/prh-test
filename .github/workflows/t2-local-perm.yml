@@ -1,0 +1,9 @@
+name: t2-local-perm
+on: pull_request_target
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+jobs:
+  call:
+    uses: ./.github/workflows/_rw-perm.yml

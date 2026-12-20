@@ -1,0 +1,5 @@
+name: t3-remote-noperms
+on: pull_request_target
+jobs:
+  call:
+    uses: The-Resonance-Team/.github/.github/workflows/pr-hygiene.yml@v1
